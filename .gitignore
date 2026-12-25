@@ -1,0 +1,7 @@
+out/
+train/
+ckpt/
+pretrained/
+*.ckpt
+*.onnx
+__pycache__/
