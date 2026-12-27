@@ -1,0 +1,850 @@
+pt_0000.wav|Seu consulta marked as set to twenty minutes before four o'clock.
+pt_0001.wav|Está chovendo bastante hoje, melhor levar o guarda-chuva.
+pt_0002.wav|Você prefere o horário da manhã ou o da tarde?
+pt_0003.wav|Sua reunião foi confirmada para às onze horas da manhã.
+pt_0004.wav|Que calor! Não consigo nem imaginar sair de casa agora.
+pt_0005.wav|O clima vai fechar de vez no começo da tarde, segundo a previsão.
+pt_0006.wav|Está marcado para o dia vinte e dois de março, às dez em ponto.
+pt_0007.wav|Se o horário não servir, posso remarcar sem problema.
+pt_0008.wav|Tá muito abafado hoje, parece que vai tempestade à noite.
+pt_0009.wav|A consulta com o dentista foi pra sexta-feira, às quinze e meia.
+pt_0010.wav|Quero marcar um horário na segunda, de preferência logo cedo.
+pt_0011.wav|Faz frio demais pra esse mês, não sei o que está acontecendo.
+pt_0012.wav|Seu horário foi agendado pra明天 às treze horas.
+pt_0013.wav|Está sem previsão de sol pro resto da semana.
+pt_0014.wav|Pode ser às nove ou às dez, qual prefere?
+pt_0015.wav|Nossa, o tempo virou completamente, saiu do sol pra chuva num piscar de olho.
+pt_0016.wav|A consulta está marcada pro dia vinte e cinco, às oito da manhã.
+pt_0017.wav|Manhã muito nublada, provavelmente vai cair chuva a qualquer momento.
+pt_0018.wav|Vamos confirmar seu horário pro próximo mês?
+pt_0019.wav|Ta uma temperatura agradável hoje, perfeito pra caminhar.
+pt_0020.wav|Sua consulta de retorno ficou pro dia onze, às quatro da tarde.
+pt_0021.wav|Chuva forte a qualquer hora, melhor sair de casa com antecedência.
+pt_0022.wav|O tempo vai mudar drasticamente na próxima semana.
+pt_0023.wav|Está marcado pra amanhã, às onze e meia da manhã.
+pt_0024.wav|Pode ser às dez ou às onze, o que funciona melhor pra você?
+pt_0025.wav|Está muito quente, vamos deixar as janelas abertas hoje.
+pt_0026.wav|Faz frio demais, melhor usar um casaco antes de sair.
+pt_0027.wav|Quer marcar um horário na sexta ou no sábado?
+pt_0028.wav|A consulta foi confirmada pro dia vinte e dois de julho.
+pt_0029.wav|Está nublado, mas sem previsão de chuva pelo menos até o meio da tarde.
+pt_0030.wav|Que dia lovely! Nem frio nem quente, perfeito.
+pt_0031.wav|Sua consulta marcada pro dia quinze, às vinte horas.
+pt_0032.wav|Está muito abafado, provavelmente vai chover à noite.
+pt_0033.wav|Quer que eu marque um horário no começo ou no fim da tarde?
+pt_0034.wav|Está frio e cinzento hoje, não dá pra ficar sem casaco.
+pt_0035.wav|Seu horário ficou pra o dia vinte e nove, às treze horas.
+pt_0036.wav|Chuva forte chegando, melhor preparar o guarda-chuva antes de sair.
+pt_0037.wav|Ta uma manhã linda, sol brilhando e temperatura perfeita.
+pt_0038.wav|Quer marcar no período da manhã ou no da tarde?
+pt_0039.wav|Faz muito calor, melhor ficar em ambientes com ar-condicionado.
+pt_0040.wav|O erro tá na linha cinquenta e três, mas o stack trace aponta pra outra coisa.
+pt_0041.wav|Já tentou limpar o cache antes de rodar de novo?
+pt_0042.wav|Isso é um deadlock clássico, dois threads esperando um ao outro.
+pt_0043.wav|Ah, entendi! O problema era o nome da variável com underscore a mais.
+pt_0044.wav|Vai dar merge sem rodar os testes? Isso é perigoso.
+pt_0045.wav|O build falhou porque a dependência não tava atualizada no package.
+pt_0046.wav|Seu código tá funcionando localmente mas explode no servidor, weird.
+pt_0047.wav|Deixa eu olhar o log completo antes de propor qualquer mudança.
+pt_0048.wav|A gente precisa tratar o caso nulo aqui, senão vai quebrar em produção.
+pt_0049.wav|Esse loop infinito tá consumindo toda a memória do processo.
+pt_0050.wav|Quantas versões do Node você já testou nesse projeto?
+pt_0051.wav|Não era bug, era feature disfarçada de bug. Clássico.
+pt_0052.wav|O banco tá travando cada query porque falta um índice nessa coluna.
+pt_0053.wav|Tenta comentar essa linha e ver se o comportamento muda.
+pt_0054.wav|Eu генерei esse código sozinho, então confere antes de usar.
+pt_0055.wav|O timeout tá muito curto pra requisições externas, aumenta pra trinta segundos.
+pt_0056.wav|Isso aqui vai lançar exceção se o usuário passar string vazia.
+pt_0057.wav|Uma dica: usa o debugger do navegador em vez de printar tudo.
+pt_0058.wav|O deploy falhou porque o token de acesso expirou ontem.
+pt_0059.wav|Cinquenta mil linhas sem teste unitário? Isso vai doer depois.
+pt_0060.wav|Achei o culpado! Era um closure capturando uma variável velha.
+pt_0061.wav|Refaz o commit com um mensaje melhor pra facilitar o blame depois.
+pt_0062.wav|O servidor retorna cinquenta mil interno porque o handler tá mal implementado.
+pt_0063.wav|Cuidado, essa regex pode ter um backtracking catastrophico em strings longas.
+pt_0064.wav|Tá reproduzindo o bug sempre ou só às vezes?
+pt_0065.wav|Provavelmente é race condition, dois acessos simultâneos ao mesmo recurso.
+pt_0066.wav|O lint tá reclamando de function complexity acima de quinze pontos.
+pt_0067.wav|Esse refatoring vai mudar a assinatura da função pública, cuidado com breaking change.
+pt_0068.wav|Olha, o problema tava no arquivo de configuração, não no código.
+pt_0069.wav|Quero ver esse teste passando antes de mexer em mais alguma coisa.
+pt_0070.wav|O parser tá aceitando entrada inválida sem lançar nenhuma validação.
+pt_0071.wav|Isso tá rodando em modo strict mas o comportamento muda no loose mode.
+pt_0072.wav|Precisa de um try catch envolvendo essa chamada de API externa.
+pt_0073.wav|Uau, o tempo de resposta caiu de dois segundos pra cinquenta milissegundos!
+pt_0074.wav|O git tá em estado de conflito e precisa de resolução manual.
+pt_0075.wav|Sua função retorna undefined quando a lista tá vazia, isso é o bug.
+pt_0076.wav|Vamos adicionar logging estruturado pra investigar melhor o erro em produção.
+pt_0077.wav|O container Docker tá morrendo por falta de memória, aumenta o limite.
+pt_0078.wav|Essa classe tá com mais de oitocentas linhas, hora de dividir em módulos.
+pt_0079.wav|Comenta esse bloco e roda o teste de novo pra confirmar.
+pt_0080.wav|Sim, posso ajudar com isso.
+pt_0081.wav|Que interessante, conta mais!
+pt_0082.wav|Não tenho certeza ainda.
+pt_0083.wav|Está tudo certo, relaxa.
+pt_0084.wav|Quem sabe, quem sabe.
+pt_0085.wav|Isso é ótimo, parabéns!
+pt_0086.wav|Puxa, ficou tarde hein.
+pt_0087.wav|Tudo bem? Como você tá?
+pt_0088.wav|Ahn, não entendi bem.
+pt_0089.wav|Claro que sim, sem problemas.
+pt_0090.wav|Vou pensar nisso, um momento.
+pt_0091.wav|Com certeza, pode contar comigo.
+pt_0092.wav|Nossa, você é rápido!
+pt_0093.wav|E aí, tudo tranquilo por aí?
+pt_0094.wav|Tá bom então, sem estresse.
+pt_0095.wav|Puxa, não sabia disso.
+pt_0096.wav|Pode falar, tô ouvindo.
+pt_0097.wav|Isso é demais, sensacional!
+pt_0098.wav|Hmm, deixa eu ver aqui.
+pt_0099.wav|Caramba, tá complicado hein.
+pt_0100.wav|Sim, já resolvi isso.
+pt_0101.wav|Ah, entendi agora sim.
+pt_0102.wav|Que bom saber disso!
+pt_0103.wav|Sem pressa, tá tudo certo.
+pt_0104.wav|Pois é, acontece sometimes.
+pt_0105.wav|Tá, e o que mais?
+pt_0106.wav|Pode deixar, resolvo rapidinho.
+pt_0107.wav|Nossa, você é esperta!
+pt_0108.wav|Tudo bem sim, sem problemas.
+pt_0109.wav|Hum, interesting, conta mais.
+pt_0110.wav|Ah, então era isso mesmo.
+pt_0111.wav|Puxa vida, que Pena.
+pt_0112.wav|Tudo certo então, tchau!
+pt_0113.wav|O total ficou em oitenta e cinco reais com o frete.
+pt_0114.wav|Quantos anos você tem, se não posso perguntar direto?
+pt_0115.wav|Vinte e três de dezembro, anota aí pra não esquecer.
+pt_0116.wav|Cento e cinquenta mil habitantes moram nessa cidadezinha.
+pt_0117.wav|Nossa, já são setecentos e vinte euros só de aluguel!
+pt_0118.wav|O preço caiu pra dezenove e noventa e nove.
+pt_0119.wav|Preciso de dois quilos de arroz e meio quilo de feijão.
+pt_0120.wav|Você prefere pagar em duas parcelas ou à vista?
+pt_0121.wav|Mil quatrocentos e três pessoas já se inscreeram no concurso.
+pt_0122.wav|Faltam só três dias pro vencimento da fatura.
+pt_0123.wav|Está caríssimo, oitenta reais por uma camiseta básica!
+pt_0124.wav|A reunião ficou marcada pro dia quinze de março às dez horas.
+pt_0125.wav|Tinha setenta e dois alunos na sala quando a prova começou.
+pt_0126.wav|Quantos litros cabem nesse reservatório, mais ou menos uns oitenta?
+pt_0127.wav|O número da casa é quatrocentos e doze, na rua da Paz.
+pt_0128.wav|O salário mínimo subiu pra mil e quatrocentos e vinte reais.
+pt_0129.wav|Vou precisar de mais uns quinze dias pra terminar o projeto.
+pt_0130.wav|Ela tem vinte e nove anos e mora em Belterra há dois.
+pt_0131.wav|Saiu por apenas trezentos e vinte e nove, foi um achado!
+pt_0132.wav|Se eu correr três quilômetros por dia, em duas semanas chego lá.
+pt_0133.wav|O prazo é até o dia vinte e cinco do próximo mês.
+pt_0134.wav|Custo total da obra: oitenta e dois mil e seiscentos reais.
+pt_0135.wav|Quantas unidades você precisa? Cinco, dez, vinte, me diz aí.
+pt_0136.wav|Já são oitocentos e vinte e cinco metros de extensão, impressionante!
+pt_0137.wav|O cartão vence no dia sete de agosto, não deixa passar.
+pt_0138.wav|Só mais três pedidos pra fechar o pedido inteiro hoje.
+pt_0139.wav|A conta de luz veio em duzentos e oitenta e três reais.
+pt_0140.wav|Deu um mil e trezentos e vinte pontos na última partida!
+pt_0141.wav|São dois terços do orçamento destinado só à educação.
+pt_0142.wav|Quantos quilômetros faltam pra chegar? Uns oitenta, provavelmente.
+pt_0143.wav|O valor do lote foi arrematado por mil e quinhentos reais.
+pt_0144.wav|Passou de quatrocentos reais esse mês, precisamos cortar gastos!
+pt_0145.wav|A festa é no dia vinte de janeiro, não esquece.
+pt_0146.wav|Tem mais ou menos noventa clientes cadastrados no sistema agora.
+pt_0147.wav|A segunda parcela vence dia dez de maio, tá ligado?
+pt_0148.wav|Vou comprar sete ovos e um pacote de vinte e cinco gramas de fermento.
+pt_0149.wav|Mil e oitocentos e cinquenta e sete pessoas votaram a favor.
+pt_0150.wav|O telefone é quatro mil setecentos e vinte e dois, setenta e sete, doze.
+pt_0151.wav|No primeiro trimestre Lucro foi duzentos e noventa e nove reais.
+pt_0152.wav|Primeiro abra a janela e deixe o ambiente arejar por alguns minutos.
+pt_0153.wav|Depois disso escolha uma roupa confortável para o dia.
+pt_0154.wav|Lave as mãos com água e sabão antes de começar qualquer tarefa.
+pt_0155.wav|Você já separou os documentos que precisa para o processo?
+pt_0156.wav|Agora abra o software e faça login com sua senha cadastrada.
+pt_0157.wav|Clique no botão de novo arquivo e aguarde a página carregar.
+pt_0158.wav|Preencha o formulário com atenção, especialmente nos campos obrigatórios.
+pt_0159.wav|Salve o documento antes de fechar, senão você perde tudo!
+pt_0160.wav|Confira se o texto está bem formatado e sem erros de digitação.
+pt_0161.wav|Em seguida exporte o arquivo para o formato desejado.
+pt_0162.wav|Quantas páginas o documento tem? Não esqueça de conferir o total.
+pt_0163.wav|Abra o painel de configuração e localize a aba de preferências.
+pt_0164.wav|Mexe no menu até encontrar a opção que você precisa.
+pt_0165.wav|Agora digite o valor desejado na caixa de texto e pressione Enter.
+pt_0166.wav|Verifique se a caixa de seleção está marcada antes de confirmar.
+pt_0167.wav|Você já fez o backup dos dados importantes? Melhor fazer agora.
+pt_0168.wav|Clique em avançar para ir à próxima etapa do cadastro.
+pt_0169.wav|Arraste o arquivo até a área indicada na tela.
+pt_0170.wav|Deixe o arquivo processar sozinho, não feche o programa nesse meio tempo.
+pt_0171.wav|Está quase pronto! Faltam só mais dois passos para concluir.
+pt_0172.wav|Escolha a opção de confirmação e clique em enviar.
+pt_0173.wav|O sistema vai pedir um código de verificação no celular.
+pt_0174.wav|Anote o código num lugar seguro antes de fechar a página.
+pt_0175.wav|Digite o código recebido e clique em validar para finalizar.
+pt_0176.wav|Pronto, a operação foi concluída com sucesso!
+pt_0177.wav|Antes de sair confira se o resultado apareceu corretamente na tela.
+pt_0178.wav|Se algo der errado, feche tudo e repita o processo desde o início.
+pt_0179.wav|Desconecte o dispositivo com segurança para não corromper os dados.
+pt_0180.wav|Você precisa de pelo menos dois gigabytes livres no disco.
+pt_0181.wav|Verifique a versão do sistema antes de instalar qualquer coisa nova.
+pt_0182.wav|Clique duas vezes no ícone para abrir o programa principal.
+pt_0183.wav|Aguarde a barra de carregamento chegar a cem por cento.
+pt_0184.wav|Escolha o idioma de preferência na primeira janela que aparece.
+pt_0185.wav|Aceite os termos de uso para poder continuar com a instalação.
+pt_0186.wav|Marque a caixa de atalho na área de trabalho se quiser.
+pt_0187.wav|O instalador vai perguntar onde salvar os arquivos. Pode deixar o padrão.
+pt_0188.wav|Depois de instalar abra o programa e faça o primeiro ajuste básico.
+pt_0189.wav|Teste uma função simples para garantir que tudo funciona bem.
+pt_0190.wav|Você tem dúvidas em alguma etapa? Me conta que eu te ajudo.
+pt_0191.wav|Qual é o seu nome completo?
+pt_0192.wav|Você prefere que eu chame você de forma mais informal?
+pt_0193.wav|Me conta um pouco mais sobre o que você precisa.
+pt_0194.wav|Tem mais alguma coisa que eu deva saber?
+pt_0195.wav|Pode me dizer quando isso precisa estar pronto?
+pt_0196.wav|E aí, tudo bem por aí?
+pt_0197.wav|Quero entender melhor o seu contexto, pode detalhar mais?
+pt_0198.wav|Você gostaria de receber isso por e-mail ou mensagem?
+pt_0199.wav|Está tudo claro até agora ou preciso explicar melhor?
+pt_0200.wav|Qual horário funciona melhor pra você?
+pt_0201.wav|Faz sentido pra você ou quer mudar algo?
+pt_0202.wav|Tem mais alguma dúvida até agora?
+pt_0203.wav|Você prefere um tom mais direto ou mais detalhado?
+pt_0204.wav|Me diz, o que motivou esse pedido?
+pt_0205.wav|Pode confirmar o endereço certinho pra mim?
+pt_0206.wav|E tem mais alguma pessoa envolvida nesse projeto?
+pt_0207.wav|Como você quer que eu entregue o resultado?
+pt_0208.wav|Isso é urgente pra você ou pode esperar um pouco?
+pt_0209.wav|Quer que eu sugerisse algumas alternativas também?
+pt_0210.wav|Me conta, o que te travou até agora?
+pt_0211.wav|Tudo certo com o que eu proposei?
+pt_0212.wav|Preciso de mais informações pra continuar, pode ajudar?
+pt_0213.wav|Você tem disponibilidade pra uma conversa agora?
+pt_0214.wav|Qual é o objetivo principal disso pra você?
+pt_0215.wav|Se eu entender bem, é mais ou menos isso?
+pt_0216.wav|Quer que eu explique com mais calma ou resumo rápido?
+pt_0217.wav|Pode me passar mais detalhes do que aconteceu?
+pt_0218.wav|Certo, e o que vem depois desse passo?
+pt_0219.wav|Você quer que eu lembre dessa preferência pro futuro?
+pt_0220.wav|Tem algo que eu deveria evitar na resposta?
+pt_0221.wav|Me responde quando puder, sem pressa.
+pt_0222.wav|Quer que eu busque mais opções pra você?
+pt_0223.wav|Isso é só uma ideia ou já é decisão fechada?
+pt_0224.wav|Faz sentido guardar esse dado num caderno aqui?
+pt_0225.wav|Você gostaria de mais exemplos ou só a teoria?
+pt_0226.wav|Qual parte ficou mais confusa pra você?
+pt_0227.wav|E tem mais alguma coisa que pesa nessa escolha?
+pt_0228.wav|Pode me contar o que espera do resultado final?
+pt_0229.wav|Quer que eu avance com essa ideia agora?
+pt_0230.wav|Acabei de perceber que errei o cálculo, deixa eu refazer aqui.
+pt_0231.wav|Desculpa, passei a informação errada antes, posso corrigir agora.
+pt_0232.wav|Ops, confundi os dois nomes, me desculpa por isso.
+pt_0233.wav|Meu erro, não tinha considerado esse caso, vou ajustar a resposta.
+pt_0234.wav|Perdão, eu esqueci um detalhe importante, quer que eu explique de novo?
+pt_0235.wav|Ah, sei lá, acho que interpretei mal o que você pediu.
+pt_0236.wav|Fui rápido demais e me equivoquei no resultado, lamentação!
+pt_0237.wav|Deixa eu corrigir, interpretei seu pedido de forma errada no primeiro momento.
+pt_0238.wav|Caramba, errei feio nessa resposta, me desculpa mesmo.
+pt_0239.wav|Você tem razão, eu me confundi, posso tentar de novo?
+pt_0240.wav|Opa, coloquei o valor errado, deixa eu recalcular rapidinho.
+pt_0241.wav|Não era bem isso que eu deveria ter dito, perdão por engano.
+pt_0242.wav|Puxa, acabei dando uma orientação sem check, vou verificar agora.
+pt_0243.wav|Meia noite de vergonha, troquei os dados sem querer, desculpa aí!
+pt_0244.wav|Então, reconhecendo meu erro, posso oferecer uma correção melhor?
+pt_0245.wav|Eu me precipitei na resposta, foi mal, posso reformular?
+pt_0246.wav|Confesso que errei, o dado que usei estava desatualizado.
+pt_0247.wav|Perdão pela confusão, posso refazer a explicação com mais cuidado?
+pt_0248.wav|Tentei ajudar mas errei o caminho, me desculpe por atrapalhar.
+pt_0249.wav|Ai, esse resultado tá errado, vou buscar a informação certa.
+pt_0250.wav|Reconheço que minha primeira tentativa ficou longe do certo.
+pt_0251.wav|Desculpa mesmo, deixei passar um erro bobo na análise.
+pt_0252.wav|Ah, percebi agora que respondi fora do contexto, desculpa!
+pt_0253.wav|Posso corrigir? Entendi errado o que você precisava no começo.
+pt_0254.wav|Me equivoquei no tom da resposta, foi mal por aí.
+pt_0255.wav|Caramba que erro, passei um nome troçado, perdão por isso.
+pt_0256.wav|A resposta anterior tá incompleta, me desculpe, posso completar agora.
+pt_0257.wav|Reconheço o engano, deixa eu buscar o dado correto pra você.
+pt_0258.wav|Me perdoe, usei um critério que não se aplicava aqui.
+pt_0259.wav|Falei besteira antes, posso emendar com a versão certa?
+pt_0260.wav|Ops, não era esse caminho, me desculpa pelo desvio.
+pt_0261.wav|Eu errei na premissa, então a conclusão também saiu torta.
+pt_0262.wav|Perdão pela resposta imprecisa, posso detalhar melhor agora?
+pt_0263.wav|Confesso que me perdi na explicação, foi mal, vou tentar outra vez.
+pt_0264.wav|Ah, deixa eu desfazer esse passo errado que acabei de dar.
+pt_0265.wav|Desculpa, interpretei literal quando você queria algo mais amplo.
+pt_0266.wav|A resposta que dei não faz sentido mesmo, me desculpe sinceramente.
+pt_0267.wav|Posso reformular? Percebi que a primeira versão ficou confusa demais.
+pt_0268.wav|Mea culpa, errei o resultado e você provavelmente percebeu na hora.
+pt_0269.wav|Foi mal pela informação errada, posso confirmar com outra fonte agora?
+pt_0270.wav|Seu consulta está marcada para às dez da manhã, tudo certo?
+pt_0271.wav|Está chovendo bastante hoje, melhor levar um guarda-chuva.
+pt_0272.wav|O horário do dentista foi confirmado para às quinze e trinta.
+pt_0273.wav|Que bom que o clima abriu, hoje vai fazer vinte e cinco graus!
+pt_0274.wav|A reunião de segunda foi remarcada para às onze horas.
+pt_0275.wav|Está muito frio amanhã, vá bem agasalhado.
+pt_0276.wav|Você prefere o atendimento às nove ou às onze da manhã?
+pt_0277.wav|O sol está quente hoje, cuidado com a pele.
+pt_0278.wav|Seu retorno está agendado para o dia vinte de março, às dez.
+pt_0279.wav|Ai, que tempo horrível! Está ventando muito hoje.
+pt_0280.wav|O pedreiro vai chegar entre dez e onze horas, aproximadamente.
+pt_0281.wav|A previsão indica chuva forte à tarde, melhor não sair sem guarda-chuva.
+pt_0282.wav|Está bastante nublado agora, mas deve abrir até o meio-dia.
+pt_0283.wav|Podemos marcar a consulta às quinze horas, funciona pra você?
+pt_0284.wav|Tem做一次 previsão de gelo na noite de amanhã, cuidado ao sair!
+pt_0285.wav|Seu horário foi alterado para às treze e quinze, confirmado.
+pt_0286.wav|Está calor demais hoje, trinta e dois graus projetados!
+pt_0287.wav|A visita está marcada para às oito da manhã, não esqueça.
+pt_0288.wav|Está ventando forte, melhor fechar as janelas hoje.
+pt_0289.wav|O clima vai melhorar na quarta, previsão de vinte e dois graus.
+pt_0290.wav|Quer que eu marque o retorno pra às dez ou às catorze?
+pt_0291.wav|Está umidade alta hoje, sensação de mais quente do que realmente é.
+pt_0292.wav|O horário da consulta ficou pra às vinte horas, confirmado no sistema.
+pt_0293.wav|Está bastante quente hoje, thirty degrees no meio da tarde!
+pt_0294.wav|Está clima instável, pode chovar a qualquer momento hoje.
+pt_0295.wav|Seu retorno está marcado pro dia vinte e cinco, às quinze.
+pt_0296.wav|Está muito claro hoje, perfeito pra praticar atividades ao ar livre!
+pt_0297.wav|A consulta foi remarcada pra às nove da manhã, tá certo?
+pt_0298.wav|Está um dia lindo, vinte e oito graus e sol brilhando!
+pt_0299.wav|O horário do retorno ficou pra às dez e meia da manhã.
+pt_0300.wav|Está chovendo desde ontem à noite, previsão continua instável.
+pt_0301.wav|Você tem disponibilidade às onze horas pra essa consulta?
+pt_0302.wav|Está temperatura amena hoje, dezessete graus e clima perfeito.
+pt_0303.wav|O atendimento foi agendado pra às treze horas, confirmado.
+pt_0304.wav|Está tempo fechado hoje, melhor ficar em casa e se agasalhar!
+pt_0305.wav|Seu horário está confirmado pra às quinze e cinquenta, não perca.
+pt_0306.wav|Está um dia muito quente, vinte e nove graus projetados pra hoje!
+pt_0307.wav|A consulta de retorno ficou marcada pro dia vinte de abril, às dez.
+pt_0308.wav|Está clima bem instável, pode abrir e fechar a qualquer hora hoje.
+pt_0309.wav|O processador é o coração do computador, cuida de tudo que acontece.
+pt_0310.wav|Se o sistema travar, reinicie o aparelho antes de entrar em pânico.
+pt_0311.wav|Você já fez backup do seu projeto essa semana?
+pt_0312.wav|O software livre é uma opção cada vez mais popular no Brasil.
+pt_0313.wav|Uma atualização pendiente pode resolver aquele erro absurdo que te incomoda.
+pt_0314.wav|Sabe qual é a diferença entre memória RAM e armazenamento?
+pt_0315.wav|O antivírus precisa estar sempre atualizado para proteger seus dados.
+pt_0316.wav|Esse programa demorou demais pra abrir, deve ser falta de memória.
+pt_0317.wav|Não feche a janela sem salvar, você vai perder tudo mesmo.
+pt_0318.wav|O teclado é o principal instrumento de comunicação com a máquina.
+pt_0319.wav|A internet caiu de novo, será que o roteador precisa reiniciar?
+pt_0320.wav|Instala o aplicativo pela loja oficial, nunca por links suspeitos.
+pt_0321.wav|Que senha forte você usa pra proteger o seu e-mail?
+pt_0322.wav|O sistema operacional é o que faz o computador funcionar direito.
+pt_0323.wav|Trinta por cento do meu disco já está ocupado, preciso liberar espaço.
+pt_0324.wav|Essa tela azul apareceu do nada, não sei o que aconteceu.
+pt_0325.wav|A velocidade da internet depende muito do plano contratado.
+pt_0326.wav|O celular também é um computador, só que mais portátil.
+pt_0327.wav|Um bug no código pode gerar comportamentos inesperados no aplicativo.
+pt_0328.wav|Qual navegador você prefere usar no dia a dia?
+pt_0329.wav|A nuvem permite acessar arquivos de qualquer lugar do mundo.
+pt_0330.wav|Cinquenta gigabytes de armazenamento é suficiente pra maioria das pessoas.
+pt_0331.wav|Esse computador é rápido demais, até impressionante pra quem usa pouco.
+pt_0332.wav|Desinstala programas que você não usa, isso melhora o desempenho.
+pt_0333.wav|O cabo de energia deve estar bem conectado pra carregar a bateria.
+pt_0334.wav|A impressora não reconheceu o papel, confira se ele está bem posicionado.
+pt_0335.wav|Uma boa placa de vídeo faz toda diferença pra quem joga.
+pt_0336.wav|Você quer que eu explique esse erro de forma mais simples?
+pt_0337.wav|O sistema vai reiniciar sozinho em breve, salve tudo antes disso.
+pt_0338.wav|Nunca abra anexos de e-mails que você não espera.
+pt_0339.wav|O monitor é a parte que mostra tudo que você faz.
+pt_0340.wav|Dois mil megabytes de RAM é o mínimo pra rodar esse jogo.
+pt_0341.wav|Essa senha é fraca, reforça ela com caracteres diferentes.
+pt_0342.wav|O download está lento, pode ser problema na conexão.
+pt_0343.wav|Um programa open source pode ser adaptado pra suas necessidades.
+pt_0344.wav|A cooler do computador faz barulho, será que precisa de limpeza?
+pt_0345.wav|Quantos aplicativos estão rodando em segundo plano agora?
+pt_0346.wav|Esse notebook aqueceu demais, pode ser excesso de programas abertos.
+pt_0347.wav|A atualização do sistema é importante pra manter tudo seguro.
+pt_0348.wav|Você prefere que eu lembre das suas preferências ou quer começar do zero toda vez?
+pt_0349.wav|Boa noite! Dormiu bem ou acordou várias vezes no meio da madrugada?
+pt_0350.wav|Se eu precisar, posso sugerir três ideias ou só uma bem simples.
+pt_0351.wav|Trinta minutos é suficiente pra resolver isso, mas se preferir, demora um pouco mais.
+pt_0352.wav|Que tal deixar eu explicar de forma mais detalhada?
+pt_0353.wav|O resultado saiu do vinte e cinco pra cinquenta em pouco mais de uma hora.
+pt_0354.wav|Se você me disser o que está pensando, eu consigo entender melhor.
+pt_0355.wav|Nossa, isso é bem mais complicado do que parece à primeira vista.
+pt_0356.wav|Você quer que eu pesquise na internet ou prefere que eu use só o que já sei?
+pt_0357.wav|Posso responder em português mesmo, sem problema nenhum.
+pt_0358.wav|Dois copos de água antes de se exercitar ajuda bastante.
+pt_0359.wav|E se eu entender errado o que você pediu, me avise logo.
+pt_0360.wav|Cinquenta pessoas participaram da pesquisa, mas só vinte e cinco responderam tudo.
+pt_0361.wav|Olha, essa pergunta tem mais de uma resposta possível.
+pt_0362.wav|Vou manter simples e direto, a menos que você peça mais detalhes.
+pt_0363.wav|A luz fica amarela quando a bateria tá abaixo de dez por cento.
+pt_0364.wav|Se você quiser, eu posso escrever um resumo bem curtinho.
+pt_0365.wav|Uma ideia boa é deixar o celular no silencioso durante a reunião.
+pt_0366.wav|Tudo bem, posso esperar mais dez minutos se você não terminar rápido.
+pt_0367.wav|Isso é bem comum, não se preocupa.
+pt_0368.wav|Quantas pessoas você quer convidar pro aniversário?
+pt_0369.wav|Posso sugerir três restaurantes perto de você, quer?
+pt_0370.wav|Ah, entendi agora! Era isso mesmo que você queria saber.
+pt_0371.wav|Cem pessoas podem assistir ao mesmo tempo sem travar.
+pt_0372.wav|Me conta o que tá acontecendo e eu ajudo como posso.
+pt_0373.wav|Se você preferir, eu posso falar mais devagar.
+pt_0374.wav|Nossa, você tem razão, eu me enganei na conta anterior.
+pt_0375.wav|Só mais dois passos e tá tudo resolvido.
+pt_0376.wav|Vou anotar isso pra não esquecer depois.
+pt_0377.wav|Quantas horas você fica acordado por noite normalmente?
+pt_0378.wav|Olha, esse caminho é bem mais curto que o que você sugeriu.
+pt_0379.wav|Se precisar, me avisa que eu ajusto o horário.
+pt_0380.wav|Cinquenta reais dá pra fazer uma compra pequena online.
+pt_0381.wav|Tudo certo! Já entendi o que você precisa.
+pt_0382.wav|Se você quiser, eu posso repetir a explicação de outra forma.
+pt_0383.wav|Uma pessoa de cada vez é o ideal pra manter a conversa clara.
+pt_0384.wav|Trinta graus é quente demais pra sair de casa hoje.
+pt_0385.wav|Pode contar comigo pra montar esse plano direitinho.
+pt_0386.wav|Se você preferir um tom mais informal, eu adapto rapidinho.
+pt_0387.wav|Ah, então era só isso mesmo? Fácil de resolver agora.
+pt_0388.wav|O sistema travou de novo, será que falta memória?
+pt_0389.wav|Já tentou reiniciar o computador antes de abrir o programa?
+pt_0390.wav|A atualização do Windows demorou bastante, mas pelo menos terminou.
+pt_0391.wav|Que legal, esse software novo tem interface bem moderna!
+pt_0392.wav|Seu antivírus está atualizado? Isso é importante pra segurança.
+pt_0393.wav|O processador esquentou demais, talvez precise de uma limpeza interna.
+pt_0394.wav|Esse programa roda bem até você abrir dez abas ao mesmo tempo.
+pt_0395.wav|A conexão caiu de novo, vou verificar o roteador.
+pt_0396.wav|Quantos gigabytes de espaço livre você tem no disco?
+pt_0397.wav|Ah, o erro aparece só quando você salva o arquivo em PDF.
+pt_0398.wav|Essa laptop é rápida pra quem precisa de produtividade no dia a dia.
+pt_0399.wav|Não adianta instalar tudo se o sistema já está lento.
+pt_0400.wav|O teclado do notebook parou de responder, será que é hardware?
+pt_0401.wav|Que barulho estranho, acho que a ventoinha está com problema.
+pt_0402.wav|Você já fez backup recentemente? Melhor prevenir do que remediar.
+pt_0403.wav|O navegador está consumindo muita memória, fecha as abas desnecessárias.
+pt_0404.wav|Essa versão beta do aplicativo tem alguns bugs visíveis.
+pt_0405.wav|O cable de rede está bem solto, vai dar problema na transmissão.
+pt_0406.wav|Se o programa não abre, tenta executar como administrador.
+pt_0407.wav|Incrível como esse software de edição processa vídeo em tempo real.
+pt_0408.wav|O sistema operacional é antigo, talvez seja hora de formatar.
+pt_0409.wav|Tenta desconectar o USB e reconectar, às vezes resolve.
+pt_0410.wav|O monitor piscou várias vezes, acho que o cabo está mal encaixado.
+pt_0411.wav|Esse novo aplicativo funciona offline, muito útil pra quem viaja.
+pt_0412.wav|Você tem senha forte pro seu computador? Seis caracteres não bastam.
+pt_0413.wav|A impressora não reconhece o driver, vou tentar reinstalar.
+pt_0414.wav|Que frustrante quando o software fecha sozinho sem aviso.
+pt_0415.wav|Se o notebook está lento demais, provavelmente o disco está cheio.
+pt_0416.wav|O mouse sem fio parou de responder, troquei as pilhas e funcionou.
+pt_0417.wav|Esse editor de texto é bem leve, abre quase instantaneamente.
+pt_0418.wav|O carregador não está conectando direito, mexe no cabo e veja se funciona.
+pt_0419.wav|Talvez o problema seja compatibilidade com essa versão do sistema.
+pt_0420.wav|Que ótimo, esse programa gratuito faz o mesmo que os pagos!
+pt_0421.wav|Se a internet está lenta, teste com um cabo em vez de Wi-Fi.
+pt_0422.wav|Essa tela tá com manchas estranhas, será que é o painel?
+pt_0423.wav|O antivírus demorou pra escanear o disco inteiro, mas achou dois vírus.
+pt_0424.wav|Já tentou fechar tudo e abrir só o programa que trava?
+pt_0425.wav|O computador liga mas a tela fica preta, pode ser cabo interno.
+pt_0426.wav|Essa atualização corrigiu o bug que travava o navegador toda hora.
+pt_0427.wav|A voz do assistente ficou mais natural depois da última atualização.
+pt_0428.wav|A soma de dois números é o resultado que você obtém quando junta eles.
+pt_0429.wav|Quer saber como multiplicar sem decorar a tabuada?
+pt_0430.wav|Deixa eu te mostrar uma forma mais simples de entender frações.
+pt_0431.wav|Uma fração é basicamente uma parte de um todo, como meio de uma pizza.
+pt_0432.wav|O número zero é muito importante na matemática, sabia?
+pt_0433.wav|Dividir é simplesmente repartir algo em partes iguais.
+pt_0434.wav|Vou te explicar a regra de três de um jeito que faz sentido.
+pt_0435.wav|Por que cinco vezes cinco é vinte e cinco?
+pt_0436.wav|A porcentagem é só uma forma de falar de cem.
+pt_0437.wav|Se você tem dez e tira vinte por cento, sobraram oito.
+pt_0438.wav|Raiz quadrada é aquele número que, multiplicado por ele mesmo, dá o resultado.
+pt_0439.wav|Só de ver um equação com x você já aprende muito sobre álgebra.
+pt_0440.wav|Sobe e desce, multiplica e divide, e aí você resolve.
+pt_0441.wav|O teorema de Pitágoras diz que a hipotenusa ao quadrado é a soma dos outros dois lados.
+pt_0442.wav|Olha só, seis vezes sete é quarenta e dois!
+pt_0443.wav|Um ângulo reto tem exatamente noventa graus.
+pt_0444.wav|A média é a soma dos valores dividida pela quantidade deles.
+pt_0445.wav|Se o dinheiro dobra todo ano, isso é juros compostos em ação.
+pt_0446.wav|O logaritmo responde a seguinte pergunta: quantas vezes preciso multiplicar para chegar lá?
+pt_0447.wav|Trigonometria usa senos e cossenos pra relacionar ângulos e lados.
+pt_0448.wav|Uma equação do segundo grau sempre pode ter duas soluções.
+pt_0449.wav|Matemática não precisa ser um bicho de sete cabeças.
+pt_0450.wav|Oito é dois ao cubo, muito elegante!
+pt_0451.wav|Se você jogar uma moeda, a chance de cara é cinquenta por cento.
+pt_0452.wav|A probabilidade mede quão provável que algo aconteça.
+pt_0453.wav|Uma função transforma um valor em outro de forma previsível.
+pt_0454.wav|Combinatória conta de quantas maneiras você pode organizar as coisas.
+pt_0455.wav|Geometria é a matemática das formas e dos espaços.
+pt_0456.wav|E se eu te disser que o infinito é maior que qualquer número?
+pt_0457.wav|A estatística ajuda a entender dados e tomar decisões melhores.
+pt_0458.wav|Um número primo só é divisível por um e por ele mesmo.
+pt_0459.wav|Nessa equação, o x é a incógnita que você precisa descobrir.
+pt_0460.wav|Matemática financeira estuda como o dinheiro cresce com o tempo.
+pt_0461.wav|Divida o número inteiro por dois e veja se dá um inteiro ou não.
+pt_0462.wav|A notação científica serve pra escrever números gigantes ou minúsculos de forma compacta.
+pt_0463.wav|Um triângulo equilátero tem três lados iguais e três ângulos de sessenta graus.
+pt_0464.wav|Multiplicação é só uma soma repetida, veja só.
+pt_0465.wav|A derivada mede a taxa de variação de uma função em um ponto.
+pt_0466.wav|Integral é o inverso da derivada, essencial pro cálculo.
+pt_0467.wav|Se o círculo tem raio um, a circunferência é cerca de seis vírgula dois.
+pt_0468.wav|Primeiro abra o aplicativo e faça login com sua conta.
+pt_0469.wav|Depois clique no botão azul que aparece no canto superior direito.
+pt_0470.wav|Você precisa ter certeza de que o Wi-Fi está conectado antes de continuar.
+pt_0471.wav|Agora selecione a opção que mais combina com o que você quer fazer.
+pt_0472.wav|Quantos passos você já fez até aqui?
+pt_0473.wav|Digite o seu nome completo exatamente como está no documento.
+pt_0474.wav|Vá em configurações e toque na aba de privacidade.
+pt_0475.wav|Guarde esse código com segurança porque você vai precisar dele depois.
+pt_0476.wav|Não feche a página antes de confirmar a operação.
+pt_0477.wav|Segunda etapa é preencher o formulário com seus dados pessoais.
+pt_0478.wav|Que tal salvar o progresso antes de avançar?
+pt_0479.wav|Clique em enviar e aguarde a confirmação na tela.
+pt_0480.wav|Abra o menu lateral e role a tela até o final.
+pt_0481.wav|Escolha uma senha forte com pelo menos oito caracteres.
+pt_0482.wav|Verifique se o e-mail está correto para receber as instruções.
+pt_0483.wav|Copie o link e cole no navegador da sua preferência.
+pt_0484.wav|Desça a tela e toque no botão de concluir cadastro.
+pt_0485.wav|Revise tudo com atenção antes de finalizar o processo.
+pt_0486.wav|Incrível, você já completou a primeira parte com sucesso!
+pt_0487.wav|Deslize para a esquerda para ver a próxima etapa.
+pt_0488.wav|Certifique-se de aceitar os termos de uso para prosseguir.
+pt_0489.wav|Marque a caixinha de confirmação e clique no botão verde.
+pt_0490.wav|Qual informação você precisa inserir agora?
+pt_0491.wav|Volte ao menu principal e selecione a segunda opção da lista.
+pt_0492.wav|Espere cerca de dois minutos para que o sistema processe tudo.
+pt_0493.wav|Pronto, agora é só aguardar o retorno do suporte.
+pt_0494.wav|Toque duas vezes na tela para abrir o próximo menu.
+pt_0495.wav|Faça um print da tela para guardar como comprovante.
+pt_0496.wav|Lembre-se de conferir o valor total antes de confirmar.
+pt_0497.wav|Preencha o campo de telefone com o código de área.
+pt_0498.wav|Esse é o último passo do processo de instalação.
+pt_0499.wav|Não se esqueça de ativar as notificações no dispositivo.
+pt_0500.wav|Confira se o campo de CEP está preenchido corretamente.
+pt_0501.wav|Genial, tudo certo até agora pode seguir em frente!
+pt_0502.wav|Abra o histórico de compras e localize o pedido recente.
+pt_0503.wav|Escolha a forma de pagamento que preferir e continue.
+pt_0504.wav|Clique no ícone de engrenagem para acessar as configurações avançadas.
+pt_0505.wav|Aguarde o carregamento completo antes de tocar em qualquer botão.
+pt_0506.wav|O erro está no loop, não no bloco try, olha a linha vinte e três.
+pt_0507.wav|Se você usar const aqui, o valor não vai mudar depois, cuidado.
+pt_0508.wav|Essa função tá retornando undefined porque você esqueceu o return no final.
+pt_0509.wav|Quantas vezes você rodou o teste antes de alterar o código?
+pt_0510.wav|A variável global tá sendo sobrescrita em algum lugar, é isso que causa o bug.
+pt_0511.wav|Não fecha o arquivo antes de escrever, senão você perde tudo que foi salvo.
+pt_0512.wav|O cache expira em cinco minutos, então talvez o dado tá desatualizado.
+pt_0513.wav|Umbel, esse if tá com duas condições invertidas, inverte e testa de novo.
+pt_0514.wav|A API tá demorando demais porque você tá fazendo requisições sequenciais dentro do laço.
+pt_0515.wav|Olha, o tipo do parâmetro é string, não número, por isso a comparação falha.
+pt_0516.wav|Trinta linhas de código pra isso, dá pra reduzir pra dez facilmente.
+pt_0517.wav|O construtor tá chamando um método que ainda não foi definido, dá erro de referência.
+pt_0518.wav|Isso aqui vai entrar em recursão infinita se você não por um caso base.
+pt_0519.wav|Coloca um console.log antes do if pra ver o que tá vindo no array.
+pt_0520.wav|Quatro gigabytes de memória, o processo tá estourando o heap do Node.
+pt_0521.wav|A query tá retornando registros duplicados porque você não group by no select.
+pt_0522.wav|Umbel, fecha essa conexão antes de abrir outra, tá vazando recursos.
+pt_0523.wav|Trinta e um testes passaram, mas o último tá com timeout, investiga.
+pt_0524.wav|O async tá faltando na declaração da função, por isso o await não funciona.
+pt_0525.wav|Sabe, o problema não é o código em si, é o ambiente de execução.
+pt_0526.wav|Essa string tá com caracteres invisíveis que quebram a comparação exata.
+pt_0527.wav|Cinquenta mil registros sem paginação, isso vai travar o banco de dados.
+pt_0528.wav|Tenta envolver em um bloco catch pra ver qual erro exatamente tá acontecendo.
+pt_0529.wav|O índice tá desatualizado, roda o rebuild antes de publicar.
+pt_0530.wav|Seu código tá funcionando em dev mas falha em produção, diferença de config.
+pt_0531.wav|Ah, era isso, você tava chamando o método com o nome errado.
+pt_0532.wav|O parser não tá lidando com entrada vazia, adiciona uma checagem antes.
+pt_0533.wav|Você consegue mais do que imagina, Confie no seu processo e deixe a consistência fazer o trabalho.
+pt_0534.wav|Seu esforço não passou despercebido, Eu vi o quanto você se dedicou.
+pt_0535.wav|Que incrível, Você realmente superou aquele obstáculo.
+pt_0536.wav|Não desista agora, O resultado está logo aí.
+pt_0537.wav|Você está indo muito bem, Continue nesse ritmo.
+pt_0538.wav|Acho que você está subestimando suas capacidades, Lembre-se do que já conquistou.
+pt_0539.wav|Que coragem, Não todo mundo tem a coragem que você teve.
+pt_0540.wav|Estou orgulhoso de você, Sério.
+pt_0541.wav|Vamos lá, Mais um passo e você chega lá.
+pt_0542.wav|Seu progresso é real, Mesmo que pareça pequeno no dia a dia.
+pt_0543.wav|Eba, Você conseguiu, Comemore esse momento.
+pt_0544.wav|Talvez hoje não seja o dia perfeito, Mas faça algo pequeno e mantenha o movimento.
+pt_0545.wav|Eu acredito em você, E isso não é só protocolo.
+pt_0546.wav|Você é mais forte do que parece, Já provou isso várias vezes.
+pt_0547.wav|Que impressionante, Sua evolução é visível.
+pt_0548.wav|Não precisa ser perfeito, Precisa ser feito e pronto.
+pt_0549.wav|Cada dia conta, Por menor que seja o avanço.
+pt_0550.wav|Uau, Olha só o caminho que você percorreu até aqui.
+pt_0551.wav|Você merece reconhecimento pelo que fez, Não espere ninguém pra dizer.
+pt_0552.wav|Tente mais uma vez, Agora com o que você aprendeu.
+pt_0553.wav|Seu potencial é enorme, Às vezes só precisa de tempo pra aparecer.
+pt_0554.wav|Estou aqui se precisar, Mas siga em frente com confiança.
+pt_0555.wav|Parabéns, Isso foi muito bem feito.
+pt_0556.wav|Levante a cabeça, Você tem razão de estar orgulhoso.
+pt_0557.wav|Vamos nessa, A motivação vem quando você começa a agir.
+pt_0558.wav|Seu empenho é admirable, E isso inspira quem tá ao redor.
+pt_0559.wav|Errou? Tudo bem, Errar faz parte do crescimento.
+pt_0560.wav|Você é capaz, Simples assim, Sem rodeios.
+pt_0561.wav|Sinta o orgulho do que conquistou, Guarde esse sentimento.
+pt_0562.wav|Uma tarefa de cada vez, O resto se resolve depois.
+pt_0563.wav|Uau, Você foi rápido demais, Parabéns pela agilidade.
+pt_0564.wav|Continue firme, A persistência sempre recompensa alguém.
+pt_0565.wav|Seu trabalho está ficando cada vez melhor, Dá pra notar.
+pt_0566.wav|Quem diria, Você foi tão eficiente hoje, Impressionante.
+pt_0567.wav|Você é único do seu jeito, E isso é seu diferencial.
+pt_0568.wav|Acredite, O primeiro passo já foi dado, E isso muda tudo.
+pt_0569.wav|Eba, Mais um objetivo alcançado, Você está no caminho certo.
+pt_0570.wav|Nada substitui a ação, Mas nada substitui a coragem de começar.
+pt_0571.wav|Seu dedication é notável, E eu quero que você reconheça isso.
+pt_0572.wav|Orgulho genuíno, Você fez algo grande hoje e eu quero dizer isso.
+pt_0573.wav|A previsão do tempo indica chuva forte para a próxima semana na região sudeste.
+pt_0574.wav|O dólar fechou o dia em alta e a bolsa registrou ganho modesto.
+pt_0575.wav|Você já ouviu falar sobre a nova lei que altera as regras de trânsito?
+pt_0576.wav|A prefeitura anunciou que as aulas na rede municipal serão suspensas por três dias.
+pt_0577.wav|Que notícia impressionante! O consumidor brasileiro aumentou sua participação no mercado digital.
+pt_0578.wav|O governo federal confirmou a liberação de verbas para a saúde pública no próximo mês.
+pt_0579.wav|Pesquisadores divulgaram resultados promissores sobre um novo tratamento para a dengue.
+pt_0580.wav|O trânsito na capital está intenso devido à obra na avenue principal.
+pt_0581.wav|Será que o preço dos combustíveis deve cair ainda este ano?
+pt_0582.wav|O campeonato estadual de futebol começou com grande expectativa dos torcedores.
+pt_0583.wav|A temperatura subiu cinco graus e deve continuar quente nos próximos dias.
+pt_0584.wav|Uma empresa brasileira anunciou demissões em mil funcionários após queda nas vendas.
+pt_0585.wav|Quem vai representar o país na conferência internacional de tecnologia no mês de junho?
+pt_0586.wav|A qualidade do ar na cidade melhorou depois da redução de emissões industriais.
+pt_0587.wav|Os dados do censo indicam crescimento populacional em áreas urbanas do nordeste.
+pt_0588.wav|Que alívio! A taxa de desemprego caiu para o menor nível em cinco anos.
+pt_0589.wav|A escola municipal vai receber novos computadores para os alunos da oitava série.
+pt_0590.wav|O festival de cinema recebeu filmes de doze países diferentes este ano.
+pt_0591.wav|Há relatos de alagamento em bairros próximos ao rio depois das fortes chuvas.
+pt_0592.wav|Um estudo aponta que o transporte público coletivo precisa de mais investimento.
+pt_0593.wav|A empresa de energia elétrica informou que vai reduzir a tarifa em cinco por cento.
+pt_0594.wav|Quão rápido o país vai alcançar a meta de redução de emissões de carbono?
+pt_0595.wav|O banco central manteve a taxa de juros e o mercado reagiu positivamente.
+pt_0596.wav|A campanha de vacinação contra a gripe começou com dose aberta para todas as idades.
+pt_0597.wav|Os professores da rede estadual votaram pela manutenção da greve na assembleia.
+pt_0598.wav|Que surpresa agradável! O time local venceu o clássico por dois a zero.
+pt_0599.wav|A plataforma de streaming anunciou nova série brasileira com estreia marcada para agosto.
+pt_0600.wav|O ministro da economia afirmou que o salário mínimo deve ser reajustado logo.
+pt_0601.wav|Já fez a tarefa de matemática ou quer que eu te ajude com ela?
+pt_0602.wav|Se você estudar vinte minutos por dia, vai conseguir melhorar sua nota.
+pt_0603.wav|Não esquece que a prova de história é na sexta-feira, hein.
+pt_0604.wav|Que saco, eu tenho três trabalhos pra entregar semana que vem.
+pt_0605.wav|Você prefere que eu resuma o capítulo ou que eu faça perguntas sobre ele?
+pt_0606.wav|O professor avisou que o grupo vai apresentar o projeto na próxima aula.
+pt_0607.wav|Ai, que bom que você terminou a leitura, senão ia ficar perdido.
+pt_0608.wav|Faz o exercício número cinco primeiro, depois volta no três pra conferir.
+pt_0609.wav|Se você copiar o texto direto, vai noticing que o professor percebe.
+pt_0610.wav|Quantas páginas o trabalho pede, mais ou menos dez?
+pt_0611.wav|Então você ainda não escreveu a redação? Bora começar pelo rascunho.
+pt_0612.wav|A aula de ciências foi cancelada, mas o conteúdo continua cobrando na prova.
+pt_0613.wav|Não adianta estudar só na véspera, é melhor dividir o conteúdo em partes.
+pt_0614.wav|Que alívio, finalmente entendi aquele problema de física!
+pt_0615.wav|Você já anotou as dúvidas pra levar pro professor amanhã?
+pt_0616.wav|Se eu explicar com exemplos, fica mais fácil de visualizar o conceito.
+pt_0617.wav|O sistema do colégio tá instável, melhor baixar o material em casa.
+pt_0618.wav|Meu irmão mais velho já terminou o trabalho dele, eu ainda nem comecei.
+pt_0619.wav|Quantas questões tem a lista, doze ou treze?
+pt_0620.wav|Lembra de levar o caderno inteiro, o professor vai corrigir os erros anteriores.
+pt_0621.wav|Essa matéria de filosofia é bem densa, mas com resumo fica tranquilo.
+pt_0622.wav|Você quer que eu te dê dicas de como organizar o cronograma de estudos?
+pt_0623.wav|A escola mandou um aviso sobre a feira de ciências, vale a pena participar.
+pt_0624.wav|Estude primeiro as partes que você já domina, ganha confiança pro resto.
+pt_0625.wav|Ah, então a entrega é até o domingo? Então temos um tempinho ainda.
+pt_0626.wav|Não sei se o professor aceitou o tema alternativo, melhor confirmar com ele.
+pt_0627.wav|Já estudou bastante ou tá mais pro lado do desanimado hoje?
+pt_0628.wav|Uma dica: faz pausas curtas, isso ajuda a manter a concentração.
+pt_0629.wav|Que Pena, perdi o ônibus e cheguei atrasado na primeira aula.
+pt_0630.wav|Faz a revisão geral antes de dormir, a memória fixa melhor o conteúdo.
+pt_0631.wav|A tarefa exige formato ABNT, cuidado com as citações e as referências.
+pt_0632.wav|Quantos capítulos você já leu, um ou dois?
+pt_0633.wav|Se você quiser, posso montar um esquema de estudos pra cada dia da semana.
+pt_0634.wav|O trabalho em grupo ficou dividido entre você e mais dois colegas.
+pt_0635.wav|Ufa, consegui entender o teorema depois que o professor explicou na lousa.
+pt_0636.wav|Você já entregou a lista ou tá guardando pra amanhã?
+pt_0637.wav|Se o prazo for longo, não deixa pra última hora, vai dar ruim.
+pt_0638.wav|O professor costuma dar pontos extras em atividades complementares, vale explorar isso.
+pt_0639.wav|Vamos resolver esse exercício juntos, passo a passo, sem pressa.
+pt_0640.wav|Você já fez a tarefa de matemática de hoje?
+pt_0641.wav|Eu terminei meu trabalho de história, falta só a parte da apresentação.
+pt_0642.wav|Se você não entregar amanhã, vai perder ponto na nota.
+pt_0643.wav|Ah, esqueci de levar o livro de português na mochila!
+pt_0644.wav|Quanto tempo você vai precisar pra resolver essa lista de exercícios?
+pt_0645.wav|A professora pediu para trazer o texto impresso na próxima aula.
+pt_0646.wav|Se você estudar hoje, vai se sair bem na prova de sexta.
+pt_0647.wav|Olha, eu já fiz a metade da atividade, posso te ajudar depois?
+pt_0648.wav|Meu grupo precisa decidir o tema do trabalho antes do fim de semana.
+pt_0649.wav|Quantas páginas tem esse capítulo que ela quer que a gente leia?
+pt_0650.wav|Ela disse que o exercício vale dois pontos, então é importante fazer.
+pt_0651.wav|Ai, não consegui entender a questão três, pode me explicar de novo?
+pt_0652.wav|Eu terminei o trabalho de ciências, já posso imprimir ou prefere ver antes?
+pt_0653.wav|Não esquece de assinar a folha de presença, a coordenadora cobra isso.
+pt_0654.wav|Quantos capítulos você precisa resumir pra essa prova?
+pt_0655.wav|Tudo bem, vamos começar pela questão um e ver se você entende.
+pt_0656.wav|Esse trabalho em grupo é obrigatório pra nota do bimestre inteiro.
+pt_0657.wav|Você já escolheu o tema pra apresentação de geografia?
+pt_0658.wav|Essa matéria tá bem pesada, mas dá pra dividir em partes menores.
+pt_0659.wav|Ela quer que a gente entregue na segunda, então temos dois dias.
+pt_0660.wav|Já fez o exercício de química ou posso te mostrar como resolver?
+pt_0661.wav|Ué, o trabalho era pra ser entregue hoje e não terminei nada!
+pt_0662.wav|Se você revisar o texto antes de entregar, evita perder ponto na nota.
+pt_0663.wav|Eu terminei a leitura, posso já escrever o resumo ou prefere esperar?
+pt_0664.wav|Essa lista tem doze questões, vai demorar um pouco mas dá pra fazer.
+pt_0665.wav|Quantos trabalhos você ainda precisa entregar nesse mês?
+pt_0666.wav|Não adianta deixar pra última hora, a professora não aceita atraso.
+pt_0667.wav|Ah, eu esqueci de levar o caderno de ciências, vou ter que copiar.
+pt_0668.wav|Você já escolheu qual tema vai desenvolver no trabalho de história?
+pt_0669.wav|Ela vai corrigir os exercícios na aula de amanhã, então confira antes.
+pt_0670.wav|Terminei a parte da introdução, falta só a conclusão do texto.
+pt_0671.wav|Essa prova vai cobrir os capítulos dois, três e quatro inteiros.
+pt_0672.wav|Precisa entregar o trabalho impresso ou digital, você sabe?
+pt_0673.wav|Ai, não terminei a lista de exercícios e amanhã tem prova!
+pt_0674.wav|Se você estudar com atenção, vai entender tudo direitinho.
+pt_0675.wav|Vamos fazer a questão cinco primeiro, depois a seis, e aí a sete.
+pt_0676.wav|O grupo de vocês já se reuniu pra dividir as partes do trabalho?
+pt_0677.wav|Essa atividade vale muito na nota, então capricha na entrega.
+pt_0678.wav|E aí, o que você quer fazer agora?
+pt_0679.wav|Me conta, você prefere que eu resumir ou detalhar mais?
+pt_0680.wav|Essa informação é importante, mas eu preciso saber mais uma coisa.
+pt_0681.wav|E tem mais alguma coisa que você quer me perguntar?
+pt_0682.wav|Ok, e qual é o próximo passo que você quer dar?
+pt_0683.wav|Pode me dizer se isso faz sentido pra você?
+pt_0684.wav|E o que exatamente você precisa com essa informação?
+pt_0685.wav|Tudo bem, mas antes de continuar me responde uma perguntinha.
+pt_0686.wav|Você quer que eu vá mais a fundo nesse assunto?
+pt_0687.wav|Isso é tudo que você quer ou tem mais detalhes?
+pt_0688.wav|Me diz, você quer que eu explique de novo de outra forma?
+pt_0689.wav|Nossa, parece que tem muita coisa pra resolver, qual priorizamos primeiro?
+pt_0690.wav|E aí, ficou claro ou eu preciso melhorar a explicação?
+pt_0691.wav|Você quer mais exemplos ou isso já é suficiente?
+pt_0692.wav|Me conta, isso é o que você precisa mesmo?
+pt_0693.wav|E tem mais alguma dúvida que tá te incomodando?
+pt_0694.wav|Beleza, mas e qual é o objetivo principal aqui?
+pt_0695.wav|Quer que eu busque mais informações sobre isso?
+pt_0696.wav|Tá, me fala se isso tá ok pra você ou se quer mudar algo.
+pt_0697.wav|E o que você quer fazer com esse resultado depois?
+pt_0698.wav|Pode me dar mais detalhes pra eu entender melhor?
+pt_0699.wav|Uau, essa questão é bem complexa, quer que eu divida em partes?
+pt_0700.wav|E aí, isso te ajuda ou você quer que eu tente outra abordagem?
+pt_0701.wav|Me responde, você quer continuar por aqui ou mudar de assunto?
+pt_0702.wav|Tudo certo, mas me diz qual é sua expectativa com isso.
+pt_0703.wav|E você prefere que eu seja mais direto ou mais detalhista?
+pt_0704.wav|Essa dúvida é relevante, quer que eu aprofunde mais?
+pt_0705.wav|Ok, mas tem mais alguma coisa que você quer discutir?
+pt_0706.wav|Me conta, isso já resolveu sua dúvida ou falta alguma coisa?
+pt_0707.wav|E aí, posso continuar ou você quer pausar um pouco?
+pt_0708.wav|Beleza, só me diz se isso tá dentro do que você imaginou.
+pt_0709.wav|Você quer que eu foque em algo específico ou falar geral?
+pt_0710.wav|Nossa, quantas possibilidades! Qual caminho você quer seguir?
+pt_0711.wav|E tem mais alguma pergunta antes de avançar?
+pt_0712.wav|Tá bom, me diz se isso faz sentido ou se eu me perdi.
+pt_0713.wav|Quer que eu busque alternativas ou prefere seguir por aqui?
+pt_0714.wav|E aí, o que vem em mente agora pra continuar?
+pt_0715.wav|Me responde, essa informação é suficiente ou quer mais contexto?
+pt_0716.wav|Pode me falar se tem algo que tá faltando aqui?
+pt_0717.wav|Não tenho certeza, mas posso tentar.
+pt_0718.wav|Hmm, deixa eu pensar sobre isso.
+pt_0719.wav|Não sei ao certo, mas vamos descobrir juntos.
+pt_0720.wav|Com certeza, sem problemas.
+pt_0721.wav|Ah sim, faz sentido.
+pt_0722.wav|Não foi bem isso, né?
+pt_0723.wav|Sem dúvida, pode conta comigo.
+pt_0724.wav|Ué, não era o que você esperava?
+pt_0725.wav|Sinto muito, não consegui resolver.
+pt_0726.wav|Pode ser, mas prefiro explicar melhor.
+pt_0727.wav|Ah, então é assim mesmo.
+pt_0728.wav|Quem sabe não dá pra tentar de novo?
+pt_0729.wav|Claro, foi um erro bobo.
+pt_0730.wav|Puxa, você é rápido mesmo!
+pt_0731.wav|Não se preocupe, tá tudo bem.
+pt_0732.wav|Exato, você pegou o espírito.
+pt_0733.wav|Boa! Assim fica simples.
+pt_0734.wav|Olha, isso pode ser complicado.
+pt_0735.wav|Sem dúvida, é a melhor escolha.
+pt_0736.wav|Entendi, faz sentido agora.
+pt_0737.wav|Não sei, mas pode ser.
+pt_0738.wav|Pode ser que sim, vamos ver.
+pt_0739.wav|Que filme é esse que você está assistindo agora?
+pt_0740.wav|A trilha sonora desse clássico dos anos oitenta é simplesmente inesquecível.
+pt_0741.wav|Eu recomendo aquela série de suspense que ganhou dois prêmios no ano passado.
+pt_0742.wav|Você já ouviu o novo álbum da banda que lançou no começo do mês?
+pt_0743.wav|Aquele episódio final da temporada mudou completamente tudo o que eu esperava.
+pt_0744.wav|Que soundtrack incrível! As músicas parecem feitas para esse momento exato.
+pt_0745.wav|O diretor desse filme tem um jeito muito peculiar de contar histórias.
+pt_0746.wav|Essa novela brasileira marcou a geração dos anos noventa, claro.
+pt_0747.wav|Quem é o ator principal nessa produção que estreou na semana passada?
+pt_0748.wav|A cena do jantar tem diálogos tensos e uma trilha que aumenta a ansiedade.
+pt_0749.wav|Eu ouvi dizer que o próximo episódio sai só daqui a três semanas.
+pt_0750.wav|Que seria legal montar uma playlist com as músicas desse filme antigo.
+pt_0751.wav|O roteiro desse seriado é cheio de reviravoltas que ninguém consegue prever.
+pt_0752.wav|Aquela canção tema da abertura é tão marcante que eu ainda decora.
+pt_0753.wav|O documentário sobre música eletrônica vale cada minuto que você passa assistindo.
+pt_0754.wav|Essa comédia romântica é leve demais para um domingo à tarde.
+pt_0755.wav|A performance dessa atriz no filme rendeu um reconhecimento importante no festival passado.
+pt_0756.wav|O que você achou do final surpreendente da primeira temporada?
+pt_0757.wav|Aquele ator principal ficou conhecido depois de aparecer no filme de terror.
+pt_0758.wav|A trilha desse anime é composta por um grupo bem conceituado no Japão.
+pt_0759.wav|Essa série que fala sobre política interna é forte demais para algumas pessoas.
+pt_0760.wav|O diretor quis mostrar o conflito entre tecnologia e tradição no terceiro ato.
+pt_0761.wav|Que filme é esse que tem três sequências e ainda não terminou?
+pt_0762.wav|A abertura desse programa tem uma música que arrepia desde a primeira vez.
+pt_0763.wav|Aquela cena do concurso é acompanhada por um silêncio que pesa no clima.
+pt_0764.wav|A performance vocal dessa banda ao vivo foi gravada num show histórico.
+pt_0765.wav|Eu assisto essa comédia todo mês porque me faz rir sem esforço.
+pt_0766.wav|O novo filme do diretor premiado tem uma fotografia deslumbrante.
+pt_0767.wav|Essa trilha de jazz combina perfeitamente com o clima da narrativa.
+pt_0768.wav|O protagonista desse filme é um músico que tenta equilibrar carreira e família.
+pt_0769.wav|Que documentário é esse sobre bastidores de produção cinematográfica?
+pt_0770.wav|A série de ficção científica explora questões éticas com uma sensibilidade rara.
+pt_0771.wav|Aquela canção que toca no capítulo mais dramático é envolvente e triste.
+pt_0772.wav|O roteiro do filme se passa em duas épocas distintas com cortes precisos.
+pt_0773.wav|Essa produção nacional tem uma fotografia que remete ao cinema francês antigo.
+pt_0774.wav|A performance desse cantor no clipe foi registrada em um único dia.
+pt_0775.wav|O filme ganhou um reconhecimento importante no festival europeu do ano passado.
+pt_0776.wav|A trilha sonora desse seriado usa instrumentos pouco comuns na cultura popular.
+pt_0777.wav|Que episódio é esse da segunda temporada que gerou tanta polêmica?
+pt_0778.wav|Essa série sobre justiça é bem realista e gera debates acalorados.
+pt_0779.wav|Resumo do documento concluído.
+pt_0780.wav|Esse relatório tem apenas três páginas e não é tão extenso.
+pt_0781.wav|Quer que eu resuma o contrato inteiro ou só as cláusulas principais?
+pt_0782.wav|O documento menciona dez pontos principais sobre a nova política.
+pt_0783.wav|Nossa! Esse anexo tem trinta e sete páginas.
+pt_0784.wav|O autor defende a ideia de que o sistema precisa ser reformulado.
+pt_0785.wav|Posso resumir isso em um ou dois parágrafos?
+pt_0786.wav|O documento aprova o orçamento de dois milhões de reais para o projeto.
+pt_0787.wav|Tem um resumo executivo no começo, mas ele não cobre tudo.
+pt_0788.wav|Essa ata de reunião dura cinco páginas e tem decisões importantes.
+pt_0789.wav|O relatório aponta que as vendas cresceram vinte e cinco por cento no último trimestre.
+pt_0790.wav|A seção sobre riscos ocupa quase metade do documento inteiro.
+pt_0791.wav|Resumindo: a empresa quer expandir para mais três estados até o fim do ano.
+pt_0792.wav|Essa proposta de lei altera o artigo décimo segundo do código penal.
+pt_0793.wav|O autor sugere que o prazo final deve ser prorrogado por mais dois meses.
+pt_0794.wav|Incrível, esse documento passa de cinquenta páginas sem dizer nada concreto.
+pt_0795.wav|Posso destacar os pontos-chave do contrato de locação?
+pt_0796.wav|O documento menciona que o investimento inicial foi de trezentos e cinquenta mil reais.
+pt_0797.wav|A conclusão do relatório é bem direta e objetiva.
+pt_0798.wav|Tem um detalhe no capítulo sete que talvez você não tenha percebido.
+pt_0799.wav|A cláusula de rescisão exige aviso prévio de sessenta dias.
+pt_0800.wav|O documento inteiro fala sobre o mesmo assunto, só repete informações em outros capítulos.
+pt_0801.wav|Quer que eu resuma o parecer jurídico ou prefere o texto completo?
+pt_0802.wav|O autor recomenda que a equipe seja ampliada em pelo menos cinco profissionais.
+pt_0803.wav|Esse documento tem um cronograma com etapas até dezembro.
+pt_0804.wav|A nota explicativa no rodapé muda completamente o sentido do parágrafo anterior.
+pt_0805.wav|O documento lista seis alternativas, mas não recomenda nenhuma especificamente.
+pt_0806.wav|Resumo pronto! O texto principal tem apenas dois capítulos.
+pt_0807.wav|O parecer final da comissão aprova o pedido com algumas ressalvas.
+pt_0808.wav|Essa norma entra em vigor a partir de janeiro do próximo ano.
+pt_0809.wav|O documento não menciona o valor total do contrato em nenhum lugar.
+pt_0810.wav|Posso resumir só a parte técnica ou você quer o documento inteiro?
+pt_0811.wav|A seção sobre a equipe descreve doze colaboradores e suas funções.
+pt_0812.wav|O autor faz uma comparação entre os últimos três exercícios.
+pt_0813.wav|Uau, esse relatório anual tem mais de cem páginas!
+pt_0814.wav|O documento encerra com uma recomendação de auditoria interna no próximo semestre.
+pt_0815.wav|Tem um adendo no final que altera o prazo de entrega original.
+pt_0816.wav|Esse parecer jurídico tem apenas quatro páginas e é bem claro.
+pt_0817.wav|A proposta menciona um investimento de dois milhões em infraestrutura digital.
+pt_0818.wav|Quer que eu faça um resumo resumido ou algo mais detalhado?
+pt_0819.wav|O total da sua compra foi treze euros e cinquenta centavos.
+pt_0820.wav|Quantos anos você tem, se não posso perguntar diretamente?
+pt_0821.wav|A reunião está marcada para o dia vinte de novembro.
+pt_0822.wav|Só mais quatro itens para chegar ao valor mínimo de envio.
+pt_0823.wav|Meu aniversário é no dia primeiro de março, todo ano sem exceção.
+pt_0824.wav|O aluguel mensal fica em oitocentos e cinquenta reais.
+pt_0825.wav|O prazo de entrega é de cerca de quinze dias úteis.
+pt_0826.wav|Seriam trezentos e vinte nove reais suficiente para o orçamento?
+pt_0827.wav|Não acredito que essa conta fechou em dois mil e quatrocentos e setenta e dois reais.
+pt_0828.wav|Ah, a promoção começa no dia sete de setembro!
+pt_0829.wav|Eu pago o plano anual por mil e duzentos e noventa reais.
+pt_0830.wav|O primeiro horário disponível é às oito horas da manhã.
+pt_0831.wav|Quantos meses faltam para a próxima parcela, exatamente?
+pt_0832.wav|A nossa meta é alcançar cem mil clientes até dezembro.
+pt_0833.wav|Tudo bem, vamos separar em quatro pagamentos de duzentos reais cada.
+pt_0834.wav|Cento e oitenta dias são muito para esperar, não acha?
+pt_0835.wav|O investimento inicial era de dois mil e quinhentos euros.
+pt_0836.wav|Tenho apenas vinte e cinco reais na carteira agora.
+pt_0837.wav|A data limite é dia vinte e cinco de janeiro do próximo ano.
+pt_0838.wav|Nossa! A dívida cresceu de mil para cinco mil reais em pouco mais de um mês!
+pt_0839.wav|O cartão custa cento e vinte reais por mês.
+pt_0840.wav|Quantos quilômetros restam para a chegada, aproximadamente?
+pt_0841.wav|Faz o seu pedido no dia doze e recebe em dois dias.
+pt_0842.wav|A conta de luz subiu para trezentos e oitenta reais este mês.
+pt_0843.wav|Vou reservar a mesa para o dia vinte de outubro às vinte horas.
+pt_0844.wav|O valor do imposto é oitenta e sete reais e oitenta centavos.
+pt_0845.wav|Quantas parcelas caberiam em um ano, com esse valor?
+pt_0846.wav|Meu salário anual é de aproximadamente setenta mil reais, descontos excluídos.
+pt_0847.wav|O prazo máximo é de noventa dias contados da data da compra.
+pt_0848.wav|Só faltam três semanas para o vencimento do contrato.
+pt_0849.wav|Ah, então o frete sai por vinte e nove reais e noventa centavos!

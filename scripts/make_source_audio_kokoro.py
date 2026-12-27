@@ -1,8 +1,9 @@
-"""Render English source recordings with Kokoro-82M (Apache 2.0, pip install kokoro soundfile).
+"""Render source recordings with Kokoro-82M (Apache 2.0, pip install kokoro soundfile).
 
 usage: make_source_audio_kokoro.py LIST.tsv LANGCODE VOICE
 LIST.tsv lines: out.wav<TAB>text
-Nox TTS used: American  a am_michael, British  b bm_george, speed 1.1
+Nox TTS used (speed 1.1): en-US a am_michael, en-GB b bm_george, es e em_alex, fr f ff_siwis,
+it i im_nicola, pt-BR p pm_alex, ja j jm_kumo, zh z zm_yunxi (ja and zh need misaki[ja] / misaki[zh])
 """
 import sys, os, time, numpy as np, soundfile as sf
 from kokoro import KPipeline
