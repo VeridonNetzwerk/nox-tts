@@ -39,6 +39,15 @@ echo "Hallo, ich bin Nox. Was kann ich für dich tun?" | piper -m de_DE-erzaehle
 
 Die `.onnx`-Datei braucht ihre `.onnx.json` daneben.
 
+## Englische Wörter im Deutschen
+
+`pronounce/de.tsv` schreibt englische Wörter so um, wie man sie auf Deutsch spricht (z. B. „Cache“ → „Käsch“), damit die deutsche Stimme sie richtig liest. Nur der Text für die Stimme wird geändert. Groß-/Kleinschreibung zählt, damit etwa „backend“ (von backen) deutsch bleibt.
+
+```python
+from pronounce import say   # scripts/pronounce.py
+text = say("Der Commit ist im Branch.")
+```
+
 ## Wie die Stimme entstanden ist
 
 Die Stimme ist vollständig synthetisch. Es wurde keine echte Person aufgenommen oder geklont.
